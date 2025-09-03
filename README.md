@@ -13,10 +13,10 @@ You have two main options to run the binaries:
 
 ```bash
 # Suppose your repository is at ~/binaries
-echo 'export PATH="$HOME/binaries:$PATH"' >> ~/.bashrc
+echo 'export PATH="$HOME/binaries/bin:$PATH"' >> ~/.bashrc
 
 # or for zsh
-echo 'export PATH="$HOME/binaries:$PATH"' >> ~/.zshrc
+echo 'export PATH="$HOME/binaries/bin:$PATH"' >> ~/.zshrc
 
 # Apply the changes
 source ~/.bashrc   # or, exec zsh
